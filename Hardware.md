@@ -15,6 +15,8 @@
 
 [PCB CAD Files](https://github.com/AlexNecakov/PUCKFish/tree/master/PCB)
 
+[Skeleton CAD Files](https://github.com/AlexNecakov/PUCKFish/tree/master/Structure%20CAD/Skeleton)
+
 
 
 **Vendor information and Bill of Materials (BOM)**
