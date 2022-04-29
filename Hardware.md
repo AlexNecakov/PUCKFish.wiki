@@ -1,5 +1,12 @@
 ### Welcome to the PUCKFish Hardware wiki!
 
+**PUCKFish Setup**
+To charge the PUCKFish, simply place the device on the wireless charging transmitter (Seen in the image below)
+Before placing the PUCKFish underwater, allow the dissolved oxygen probe to calibrate whilst above water.
+
+***
+
+
 **PCB Board & Schematic Diagrams:**
 
 ![Screen Shot 2022-04-29 at 2 32 18 PM](https://user-images.githubusercontent.com/90861387/166057938-681423d2-bae0-409a-94e0-7605cd978453.png)
