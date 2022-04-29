@@ -13,6 +13,10 @@
 
 ***
 
+[PCB CAD Files](https://github.com/AlexNecakov/PUCKFish/tree/master/PCB)
+
+
+
 **Vendor information and Bill of Materials (BOM)**
 
 Vendor - Item(s) Purchased In Order of Total Cost
