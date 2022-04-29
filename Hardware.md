@@ -1,24 +1,22 @@
-Welcome to the PUCKFish Hardware wiki!
+### Welcome to the PUCKFish Hardware wiki!
 
-Schematic / PCB / CAD diagrams of all components of your project: please include in PDF format
-AND the actual CAD / CAM files (would you want to redraw them from scratch?)
-PCB Board & Schematic Diagrams:
+**PCB Board & Schematic Diagrams:**
 
 ![Screen Shot 2022-04-29 at 2 32 18 PM](https://user-images.githubusercontent.com/90861387/166057938-681423d2-bae0-409a-94e0-7605cd978453.png)
 
 ![Screen Shot 2022-04-29 at 2 32 03 PM](https://user-images.githubusercontent.com/90861387/166057953-ee35eb5e-1450-4450-b8ef-5aaca8ba22b7.png)
 
-Design CAD:
+**Design CAD:**
+
 ![Screen Shot 2022-04-29 at 3 36 33 PM](https://user-images.githubusercontent.com/90861387/166058129-50fd2a5b-a1c8-4a9e-8b1b-fb74388b65fa.png)
 
 
 ***
 
+**Vendor information and Bill of Materials (BOM)**
 
-Vendor Information
+Vendor - Item(s) Purchased In Order of Total Cost
 
-Vendor
-Item(s) Purchased In Order of Total Cost
 1) Adafruit - [LoRa Feather board](https://www.adafruit.com/product/3178),[Light Sensor](https://www.adafruit.com/product/4681), [Battery](https://www.adafruit.com/product/1578), [SD Card](https://www.adafruit.com/product/4899), [Wireless Charging Transmitter](https://www.adafruit.com/product/2162) - $273.66
 2) Entropy Resin - [CCS Resin + Slow Hardener 1.5 Gal kit](https://entropyresins.com/product/ccr-clear-casting-epoxy/) - $190.00
 3) Atlas Scientific - [Dissolved Oxygen Kit](https://atlas-scientific.com/kits/gravity-analog-do-kit/) - $144.99
@@ -30,7 +28,7 @@ Item(s) Purchased In Order of Total Cost
 
 ***
 
-Data Sheets:
+**Data Sheets:**
 1) [MS583730BA01-50 Pressure Sensor](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5837-30BA&DocType=DS&DocLang=English) 
 2) [BH1750 Light Sensor](https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf)
 3) [Atlas Scientific Dissolved Oxygen Sensor](https://files.atlas-scientific.com/Gravity-DO-datasheet.pdf)
@@ -40,7 +38,7 @@ Data Sheets:
 
 ***
 
-Power Requirements:
+**Power Requirements:**
 1) MS583730BA01-50 Pressure Sensor - Measurement Range: 0 - 30 bar | Supply Voltage (V): 1.5 - 3.6 | Standby Current (uA): 0.6 |	Active Current (mA): 1.25
 2) BH1750 Light Sensor - Measurement Range: 0 to 65K+ lux | Supply Voltage (V): 2.4 - 3.6 | Standby Current (uA): 1 | Active Current (mA): 0.12
 3) Atlas Scientific Dissolved Oxygen Probe - Supply Voltage (V): 3.3 - 5 | Standby Current (uA): 1 | Active Current (mA): 0.3
@@ -51,7 +49,7 @@ Power Requirements:
 
 ***
 
-Final Hardware:
+**Final Hardware:**
 
 ![672340406](https://user-images.githubusercontent.com/90861387/166063708-b37b2db0-357d-4c05-b7fb-dfa9bae4b17e.jpg)
 
