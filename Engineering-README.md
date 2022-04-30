@@ -31,7 +31,6 @@ Several sensors require access to the water to measure their respective characte
 PUCKFish uses an IMU to measure current speed and direction. Because PUCKFish is shaped as a sphere, how it leans in the water determines which direction and how fast the water is moving. The decision as to how PUCKFish measures current speed and direction is an important factor as to how the device is shaped overall. Other methods of measuring current, like weather vanes or flow tubes, are too delicate and are unable to operate for long periods underwater with any degree of reliability. The design of PUCKFish’s enclosure can be found below. The IMU for PUCKFish can be found in both the Hardware README Section and the Software README Section.
 
 **Enclosure Design**
-
 PUCKFish uses a 3d Printed skeleton to hold electronic components and is encased within an epoxy shell. Sensors that need access to the water protrude from the epoxy shell in order to successfully measure the required components.
 
 The 3d Printed Skeleton is the product of several steps of iteration to fit the PCB and accommodate the Qi wireless charging receiver. By using the newest version of the skeleton and printing on a 3D printer of correct size, this element may be printed with no extra manufacturing steps. Inserting the PCB is simple. For more information on the 3D printed skeleton, view relevant documentation in the Hardware README.
@@ -53,4 +52,5 @@ For a general description of how to manufacture PUCKFish follow the instructions
 10. Wait three days in between epoxy cures. The device is ready to operate after charging after the last cure period.
 
 **Operation**
-	See the Users Manual for information on how to operate PUCKFish.
+
+See the Users Manual for information on how to operate PUCKFish.
