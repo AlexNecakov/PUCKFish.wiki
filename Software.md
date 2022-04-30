@@ -6,7 +6,6 @@
 - [Installation](#installation)
 - [Building](#building)
 - [Debugging](#debugging)
-- [Development](#development)
 
 ## Overview
 This is the software documentation for the 2021-22 PUCKFish Senior Design Project for our client, Fathom Fishing. This program runs on an [Adafruit Feather M0 with built-in LoRa RFM95 radio](https://www.adafruit.com/product/3178) connected to our complete PUCKFish electronics board and sensor suite. Within this documentation you will find information about how to install, build, and flash the software onto new boards, dependencies and uses of existing functions, and how to make future changes to the software.
@@ -44,5 +43,3 @@ The PUCKFish will periodically print to Serial Monitor with debug information. A
 If transmissions verification is needed, a second Feather Board with LoRa radio unit can be set up as a receiver to view the data transmitted by the unit under test. To set up the receiver unit, open up the `FlagpoleServer `project in PIO Core and build/upload to the receiver with `pio run -t upload`, followed by `pio device monitor`. Data received will be printed out to the Serial Monitor.
 ### Viewing Data Graphically
 To demonstrate data collection/transmission graphically, a Node.js Webserver can also be set up to handle the data received by a Feather Board running the `FlagpoleServer` project. If not already installed, install Node.js following [these](https://nodejs.org/en/download/) instructions.  Open up the `FlagpoleWeb` directory in your terminal of choice, and run the `npm install` command for first-time setup. To launch the webserver, run the command `node app.js` and navigate to the url `http://localhost:8000/` in your browser of choice.
-
-## Development
