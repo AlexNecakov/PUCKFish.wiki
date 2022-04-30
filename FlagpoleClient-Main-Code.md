@@ -2,7 +2,7 @@
 ### (Main Embedded Software)
 
 ## Overview
-This is the documentation for the FlagpoleClient PlatformIO project, which contains our main embedded software that runs on the PUCKFish devices. This project can be found in `PUCKFish\FlagpoleClient` and was made using the PlatformIO IDE project creation tool. It uses the Arduino framework as a base and PlatformIO to configure build preferences and library dependencies. The majority of the code written is found in `\src\main.cpp`. PlatformIO will install dependencies into `\.pio\libdeps\adafruit_feather_m0\`. Additional dependencies are tracked in this repository due to various modifications made to work with the PUCKFish platform or have been custom written for this project and are found in `\lib\`.
+This is the documentation for the FlagpoleClient PlatformIO project, which contains our main embedded software that runs on the PUCKFish devices. This project can be found in [PUCKFish\FlagpoleClient](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleClient) and was made using the PlatformIO IDE project creation tool. It uses the Arduino framework as a base and PlatformIO to configure build preferences and library dependencies. The majority of the code written is found in [\src\main.cpp](https://github.com/AlexNecakov/PUCKFish/blob/master/FlagpoleClient/src/main.cpp). PlatformIO will install dependencies into \.pio\libdeps\adafruit_feather_m0\. Additional dependencies are tracked in this repository due to various modifications made to work with the PUCKFish platform or have been custom written for this project and are found in [\lib\](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleClient/lib).
 
 ## Function List
 ### `void setup()`
