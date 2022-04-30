@@ -1,30 +1,18 @@
-### Welcome to the PUCKFish Hardware wiki!
+# PUCKFish Hardware Documentation
 
-
-
-**PUCKFish Setup**
-
+## Setup
 To charge the PUCKFish, simply place the device on the wireless charging transmitter (Seen in the image below).
+Charging and power on must occur above water to allow the dissolved oxygen probe and prevent damage to charging circuitry.
 
-Before placing the PUCKFish underwater, allow the dissolved oxygen probe to calibrate whilst above water.
+## Images:
+### PCB Layout
+![PCB Layout](https://github.com/AlexNecakov/PUCKFish/PCB/Images/LayoutPCB.png)
+### Electrical Schematic
+![Electrical Schematic](https://user-images.githubusercontent.com/90861387/166057953-ee35eb5e-1450-4450-b8ef-5aaca8ba22b7.png)
+### Enclosure CAD
+![Enclosure CAD](https://user-images.githubusercontent.com/90861387/166058129-50fd2a5b-a1c8-4a9e-8b1b-fb74388b65fa.png)
 
-***
-
-
-**PCB Board & Schematic Diagrams:**
-
-![Screen Shot 2022-04-29 at 2 32 18 PM](https://user-images.githubusercontent.com/90861387/166057938-681423d2-bae0-409a-94e0-7605cd978453.png)
-
-![Screen Shot 2022-04-29 at 2 32 03 PM](https://user-images.githubusercontent.com/90861387/166057953-ee35eb5e-1450-4450-b8ef-5aaca8ba22b7.png)
-
-**Design CAD:**
-
-![Screen Shot 2022-04-29 at 3 36 33 PM](https://user-images.githubusercontent.com/90861387/166058129-50fd2a5b-a1c8-4a9e-8b1b-fb74388b65fa.png)
-
-
-***
-
-[PCB CAD Files](https://github.com/AlexNecakov/PUCKFish/tree/master/PCB)
+[PCB CAD Files](https://github.com/AlexNecakov/PUCKFish/PCB)
 
 [Skeleton CAD Files](https://github.com/AlexNecakov/PUCKFish/tree/master/Structure%20CAD/Skeleton)
 
