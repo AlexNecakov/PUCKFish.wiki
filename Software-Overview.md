@@ -1,12 +1,5 @@
 # PUCKFish Software Documentation
 
-## Contents
-- [Overview](#overview)
-- [Dependencies](#dependencies)
-- [Installation](#installation)
-- [Building](#building)
-- [Debugging](#debugging)
-
 ## Overview
 This is the software documentation for the 2021-22 PUCKFish Senior Design Project for our client, Fathom Fishing. This program runs on an [Adafruit Feather M0 with built-in LoRa RFM95 radio](https://www.adafruit.com/product/3178) connected to our complete PUCKFish electronics board and sensor suite. Within this documentation you will find information about how to install, build, and flash the software onto new boards, dependencies and uses of existing functions, and how to make future changes to the software.
 
