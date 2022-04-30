@@ -6,9 +6,13 @@ Charging and power on must occur above water to allow the dissolved oxygen probe
 
 ## Images:
 ### PCB Layout
-![PCB Layout](https://github.com/AlexNecakov/PUCKFish/PCB/Images/LayoutPCB.png)
+![PCB Layout](https://github.com/AlexNecakov/PUCKFish/blob/master/PCB/Images/LayoutPCB.PNG)
+### PCB Render Top
+![PCB Render Top](https://github.com/AlexNecakov/PUCKFish/blob/master/PCB/Images/RenderTop.png)
+### PCB Render Bottom
+![PCB Render Bottom](https://github.com/AlexNecakov/PUCKFish/blob/master/PCB/Images/RenderBot.png)
 ### Electrical Schematic
-![Electrical Schematic](https://user-images.githubusercontent.com/90861387/166057953-ee35eb5e-1450-4450-b8ef-5aaca8ba22b7.png)
+![Electrical Schematic](https://github.com/AlexNecakov/PUCKFish/blob/master/PCB/Images/Schematic.PNG)
 ### Enclosure CAD
 ![Enclosure CAD](https://user-images.githubusercontent.com/90861387/166058129-50fd2a5b-a1c8-4a9e-8b1b-fb74388b65fa.png)
 
@@ -21,7 +25,7 @@ Charging and power on must occur above water to allow the dissolved oxygen probe
 
 ***
 
-**Vendor information and Bill of Materials (BOM)**
+## Vendor information and Bill of Materials (BOM)
 
 Vendor - Item(s) Purchased In Order of Total Cost
 
