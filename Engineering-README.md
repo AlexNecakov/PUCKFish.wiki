@@ -9,9 +9,10 @@ PUCKFish is an underwater array of sensors meant to characterize underwater envi
 **Design Process**
 	
 The architecture of PUCKFish optimized for two priorities, Cost and Survivability. From these priorities, three major challenges were identified.
-PCB and Electronics Design: Any electronics used must use low-current draw. The electronics must also be recharged without introducing a risk of water-intrusion. Any sensors used must be low-cost.
-Sensing Current Speed and Direction: Any method used to measure current speed and direction must be robust and simple.
-Enclosure Design: An enclosure must be able to protect against high-pressure environments as well as protect electronics from saltwater intrusion.
+
+1.PCB and Electronics Design: Any electronics used must use low-current draw. The electronics must also be recharged without introducing a risk of water-intrusion. Any sensors used must be low-cost.
+2. Sensing Current Speed and Direction: Any method used to measure current speed and direction must be robust and simple.
+3. Enclosure Design: An enclosure must be able to protect against high-pressure environments as well as protect electronics from saltwater intrusion.
 Any design change should carefully consider these challenges and decide on the appropriate trades to achieve survivability and a low cost.
 
 **PCB and Electronics Design**
@@ -28,7 +29,8 @@ Several sensors require access to the water to measure their respective characte
 
 **Sensing Current Speed and Direction**
 PUCKFish uses an IMU to measure current speed and direction. Because PUCKFish is shaped as a sphere, how it leans in the water determines which direction and how fast the water is moving. The decision as to how PUCKFish measures current speed and direction is an important factor as to how the device is shaped overall. Other methods of measuring current, like weather vanes or flow tubes, are too delicate and are unable to operate for long periods underwater with any degree of reliability. The design of PUCKFish’s enclosure can be found below. The IMU for PUCKFish can be found in both the Hardware README Section and the Software README Section.
-Enclosure Design
+
+**Enclosure Design**
 
 PUCKFish uses a 3d Printed skeleton to hold electronic components and is encased within an epoxy shell. Sensors that need access to the water protrude from the epoxy shell in order to successfully measure the required components.
 
