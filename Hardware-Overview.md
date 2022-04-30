@@ -24,7 +24,7 @@ Charging and power on must occur above water to allow the dissolved oxygen probe
 |Radwell | [Salinity](https://www.radwell.com/en-US/Buy/DIODES%20INC/DIODES%20INC/ZXCT1107SA-7), [Pressure](https://www.radwell.com/en-US/Buy/TE%20CONNECTIVITY/TE%20CONNECTIVITY/MS583730BA01-50) |  $55.74|
 |Digikey | [Qi Wireless Charging Receiver](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1901/5629432?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDa4ArAEwIC6AvvYVWeAJwAMEDQA)| $22.01 |
 |Defender | [Anti-Torsion Cable](https://www.defender.com/product.jsp?id=6516740) | |
-|JLC PCB | PCB Boards | $21.80 |
+|JLC PCB | [PCB Boards](https://jlcpcb.com/) | $21.80 |
 
 ## Sensor/Peripheral Specs
 | Sensor | Measurement Collected | Measurement Range | Standby Current (uA) | Active Current (mA) | Data Sheet | 
