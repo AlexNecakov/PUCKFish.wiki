@@ -21,21 +21,21 @@ PUCKFish Software contains the following as software dependencies:
 ## Installation
 1. Clone the [PUCKFish GitHub repository](https://github.com/AlexNecakov/PUCKFish)
 2. Install PlaformIO IDE or Core as prefered. Follow PlaformIO's [instru](https://docs.platformio.org/en/latest/integration/ide/pioide.html#platformio-for-vscode)[ctions](https://docs.platformio.org/en/latest/core/quickstart.html) for installation. (Remaining instructions here will assume you installed PIO Core and will give needed command line commands to finish setup.)
-3. Open the `PUCKFish\FlagpoleClient` directory in your terminal of choice
+3. Open the [PUCKFish\FlagpoleClient](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleClient) directory in your terminal of choice
 4. Install PlatformIO library dependencies for the project with the command `pio lib install`
 
 ## Building
 1. Connect the Feather Board to your development computer using the onboard MicroUSB header.
-2. Open the `PUCKFish\FlagpoleClient` directory in your terminal of choice
+2. Open the [PUCKFish\FlagpoleClient](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleClient) directory in your terminal of choice
 3. Build and upload code to the Feather Board with the command `pio run -t upload`
 
 ## Debugging
 ### Viewing Serial Monitor
-The PUCKFish will periodically print to Serial Monitor with debug information. Additional information can be printed when additional print statements are added. To view information on serial monitor, connect the Feather Board to your computer, open up the `FlagpoleClient` project in PIO Core and run the command `pio device monitor`
+The PUCKFish will periodically print to Serial Monitor with debug information. Additional information can be printed when additional print statements are added. To view information on serial monitor, connect the Feather Board to your computer, open up the [FlagpoleClient](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleClient) project in PIO Core and run the command `pio device monitor`
 ### Verifying Transmission of Data over LoRa
-If transmissions verification is needed, a second Feather Board with LoRa radio unit can be set up as a receiver to view the data transmitted by the unit under test. To set up the receiver unit, open up the `FlagpoleServer `project in PIO Core and build/upload to the receiver with `pio run -t upload`, followed by `pio device monitor`. Data received will be printed out to the Serial Monitor.
+If transmissions verification is needed, a second Feather Board with LoRa radio unit can be set up as a receiver to view the data transmitted by the unit under test. To set up the receiver unit, open up the [FlagpoleServer](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleServer) `project in PIO Core and build/upload to the receiver with `pio run -t upload`, followed by `pio device monitor`. Data received will be printed out to the Serial Monitor.
 ### Viewing Data Graphically
-To demonstrate data collection/transmission graphically, a Node.js Webserver can also be set up to handle the data received by a Feather Board running the `FlagpoleServer` project. If not already installed, install Node.js following [these](https://nodejs.org/en/download/) instructions.  Open up the `FlagpoleWeb` directory in your terminal of choice, and run the `npm install` command for first-time setup. To launch the webserver, run the command `node app.js` and navigate to the url `http://localhost:8000/` in your browser of choice.
+To demonstrate data collection/transmission graphically, a Node.js Webserver can also be set up to handle the data received by a Feather Board running the [FlagpoleServer](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleServer) project. If not already installed, install Node.js following [these](https://nodejs.org/en/download/) instructions.  Open up the `FlagpoleWeb` directory in your terminal of choice, and run the `npm install` command for first-time setup. To launch the webserver, run the command `node app.js` and navigate to the url `http://localhost:8000/` in your browser of choice.
 
 ## Additional Documentation
 For additional information on the main embedded code, including a list of functions, see the [FlagpoleClient](https://github.com/AlexNecakov/PUCKFish/wiki/FlagpoleClient-Main-Code) wiki page. For additional information on the helper project to receive transmitted data, see the [FlagpoleServer](https://github.com/AlexNecakov/PUCKFish/wiki/FlagpoleServer-Receiver-Code) wiki page.
