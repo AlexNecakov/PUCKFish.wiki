@@ -10,7 +10,7 @@ PUCKFish is an underwater array of sensors meant to characterize underwater envi
 	
 The architecture of PUCKFish optimized for two priorities, Cost and Survivability. From these priorities, three major challenges were identified.
 
-1.PCB and Electronics Design: Any electronics used must use low-current draw. The electronics must also be recharged without introducing a risk of water-intrusion. Any sensors used must be low-cost.
+1. PCB and Electronics Design: Any electronics used must use low-current draw. The electronics must also be recharged without introducing a risk of water-intrusion. Any sensors used must be low-cost.
 
 2. Sensing Current Speed and Direction: Any method used to measure current speed and direction must be robust and simple.
 
