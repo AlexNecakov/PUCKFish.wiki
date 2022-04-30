@@ -2,7 +2,7 @@
 ### (Embedded Software for Debugging)
 
 ## Overview
-This is the documentation for the FlagpoleServer PlatformIO project, which contains embedded software that runs on an Adafruit Feather Board to receive LoRa transmissions from a PUCKFish running the FlagpoleClient project. This project can be found in `PUCKFish\FlagpoleServer` and was made using the PlatformIO IDE project creation tool. It uses the Arduino framework as a base and PlatformIO to configure build preferences and library dependencies. The majority of the code written is found in `\src\main.cpp`. PlatformIO will install dependencies into `\.pio\libdeps\adafruit_feather_m0\`.
+This is the documentation for the FlagpoleServer PlatformIO project, which contains embedded software that runs on an Adafruit Feather Board to receive LoRa transmissions from a PUCKFish running the FlagpoleClient project. This project can be found in [PUCKFish\FlagpoleServer](https://github.com/AlexNecakov/PUCKFish/tree/master/FlagpoleServer) and was made using the PlatformIO IDE project creation tool. It uses the Arduino framework as a base and PlatformIO to configure build preferences and library dependencies. The majority of the code written is found in [\src\main.cpp](https://github.com/AlexNecakov/PUCKFish/blob/master/FlagpoleServer/src/main.cpp). PlatformIO will install dependencies into \.pio\libdeps\adafruit_feather_m0\.
 
 ## Function List
 ### `void setup()`
