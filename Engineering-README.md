@@ -28,7 +28,8 @@ Enclosure Design
 	The epoxy shell was developed specifically with survivability and cost in mind. Metallic or plastic structures containing the electronics introduce the problem of seams connecting the devices. In each of these cases, expensive manufacturing techniques as well as complex sealing surfaces between the seams of segments are damaging to both cost as well as survivability. Manufacturing the epoxy shell requires a series of two molds to form, one mold that forms the final silicone form, and the final silicone form that creates the epoxy shell. It is essential that the silicone mold is used to form the epoxy casing, as 3D printed molds are too porous for the epoxy to form in and other machined elements are too costly to make. To find the mold’s as well as the mold making process, go to the Hardware README and find the relevant CAD models in the Github.
 
 **Manufacturing PUCKFish**
-	For a general description of how to manufacture PUCKFish follow the instructions below.
+
+For a general description of how to manufacture PUCKFish follow the instructions below.
 1. First, Populate the PCB with the required components as shown in the Hardware README
 2. 3D print the PCB skeleton for the electronics.
 3. 3D print the Silicone mold molds.
@@ -41,5 +42,4 @@ Enclosure Design
 10. Wait three days in between epoxy cures. The device is ready to operate after charging after the last cure period.
 
 **Operation**
-
 	See the Users Manual for information on how to operate PUCKFish.
