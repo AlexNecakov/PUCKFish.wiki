@@ -29,7 +29,7 @@ PUCKFish Software contains the following as software dependencies:
 ## Installation
 1. Clone the [PUCKFish GitHub repository](https://github.com/AlexNecakov/PUCKFish)
 2. Install PlaformIO IDE or Core as prefered. Follow PlaformIO's [instru](https://docs.platformio.org/en/latest/integration/ide/pioide.html#platformio-for-vscode)[ctions](https://docs.platformio.org/en/latest/core/quickstart.html) for installation. (Remaining instructions here will assume you installed PIO Core and will give needed command line commands to finish setup.)
-3. Open the PUCKFish\FlagpoleClient directory in your terminal of choice
+3. Open the `PUCKFish\FlagpoleClient` directory in your terminal of choice
 4. Install PlatformIO library dependencies for the project with the command `pio lib install`
 
 ## Building
@@ -43,6 +43,6 @@ The PUCKFish will periodically print to Serial Monitor with debug information. A
 ### Verifying Transmission of Data over LoRa
 If transmissions verification is needed, a second Feather Board with LoRa radio unit can be set up as a receiver to view the data transmitted by the unit under test. To set up the receiver unit, open up the `FlagpoleServer `project in PIO Core and build/upload to the receiver with `pio run -t upload`, followed by `pio device monitor`. Data received will be printed out to the Serial Monitor.
 ### Viewing Data Graphically
-To demonstrate data collection/transmission graphically, a Node.js Webserver can also be set up to handle the data received by a Feather Board running the `FlagpoleServer` project. If not already installed, install Node.js following [these](https://nodejs.org/en/download/) instructions.  Open up the `FlagpoleWeb` directory in your terminal of choice, and run the `npm install` command for first-time setup. To launch the webserver, run the command `node app.js` and navigate to the url http://localhost:8000/ in your browser of choice.
+To demonstrate data collection/transmission graphically, a Node.js Webserver can also be set up to handle the data received by a Feather Board running the `FlagpoleServer` project. If not already installed, install Node.js following [these](https://nodejs.org/en/download/) instructions.  Open up the `FlagpoleWeb` directory in your terminal of choice, and run the `npm install` command for first-time setup. To launch the webserver, run the command `node app.js` and navigate to the url `http://localhost:8000/` in your browser of choice.
 
 ## Development
