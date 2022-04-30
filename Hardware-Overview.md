@@ -1,11 +1,14 @@
 # PUCKFish Hardware Documentation
 
+## Overview
+This is the hardware documentation for the 2021-22 PUCKFish Senior Design Project for our client, Fathom Fishing. Within this documentation you will find information about how to setup PUCKFish hardware, links to CAD and PCB design projects, our vendor list, bill of materials, sensor spec list (with data sheet links), and images of hardware.
+
 ## Setup
 To charge the PUCKFish, simply place the device on the wireless charging transmitter (Seen in the image below).
 Charging and power on must occur above water to allow the dissolved oxygen probe and prevent damage to charging circuitry.
 
 ## CAD Files
-[PCB CAD Files](https://github.com/AlexNecakov/PUCKFish/PCB)
+[PCB Eagle Project](https://github.com/AlexNecakov/PUCKFish/tree/master/PCB)
 
 [Skeleton CAD Files](https://github.com/AlexNecakov/PUCKFish/tree/master/Structure%20CAD/Skeleton)
 
@@ -23,24 +26,16 @@ Charging and power on must occur above water to allow the dissolved oxygen probe
 |Defender | [Anti-Torsion Cable](https://www.defender.com/product.jsp?id=6516740) | |
 |JLC PCB | PCB Boards | $21.80 |
 
-## Data Sheets
-1) [MS583730BA01-50 Pressure Sensor](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5837-30BA&DocType=DS&DocLang=English) 
-2) [BH1750 Light Sensor](https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf)
-3) [Atlas Scientific Dissolved Oxygen Sensor](https://files.atlas-scientific.com/Gravity-DO-datasheet.pdf)
-4) [ZXCT1107SA-7 Current Diode](https://www.diodes.com/assets/Datasheets/ZXCT1107_10.pdf)
-5) [MPU-6050 IMU](http://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf)
-6) [RFM9x LoRa 915 Radio](https://www.hoperf.com/data/upload/portal/20190801/RFM96W-V2.0.pdf)
-
-## Sensor Specs
-| Sensor
-1) MS583730BA01-50 Pressure Sensor - Measurement Range: 0 - 30 bar | Supply Voltage (V): 1.5 - 3.6 | Standby Current (uA): 0.6 |	Active Current (mA): 1.25
-2) BH1750 Light Sensor - Measurement Range: 0 to 65K+ lux | Supply Voltage (V): 2.4 - 3.6 | Standby Current (uA): 1 | Active Current (mA): 0.12
-3) Atlas Scientific Dissolved Oxygen Probe - Supply Voltage (V): 3.3 - 5 | Standby Current (uA): 1 | Active Current (mA): 0.3
-4) ZXCT1107SA-7 Current Diode - Measurement Range: 1 uA to 2.064 mA | Supply Voltage (V): 2.5 - 36 | Standby Current (uA): 3 | Active Current (mA): 8.5
-5) MPU-6050 IMU - Supply Voltage (V): 3.3 | Standby Current (uA): 15 | Active Current (mA): 4.1
-6) RFM9x LoRa 915 Radio - Measurement Range: 5 - 20 dbm | Supply Voltage (V): 3.3 - 3.7 | Standby Current (uA): 300 | Active Current (mA): 120
-7) Qi Transmitter - Supply Voltage (V): 5
-
+## Sensor/Peripheral Specs
+| Sensor | Measurement Collected | Measurement Range | Standby Current (uA) | Active Current (mA) | Data Sheet | 
+|---|---|---|---|---|---|
+| MS583730BA01-50 | Pressure, Temperature | 0 - 30 bar | 0.6 | 1.25 | [link](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5837-30BA&DocType=DS&DocLang=English) |
+| BH1750 | Light | 0 to 65K+ lux | 1 | 0.12 | [link](https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf)|
+| Atlas Scientific Dissolved Oxygen Probe | Dissolved Oxygen | 0 to 100% saturation | 1 | 0.3 | [link](https://files.atlas-scientific.com/Gravity-DO-datasheet.pdf) |
+| ZXCT1107SA-7 Current Diode | Current/Salinity| 1 uA to 2.064 mA | 3 | 8.5 | [link](https://www.diodes.com/assets/Datasheets/ZXCT1107_10.pdf) |
+| MPU-6050 IMU| Acceleration, Orientation, Temperature | 3-axis | 15 | 4.1 | [link](http://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf) |
+| RFM9x LoRa 915 Radio | LoRa | 5 - 20 dbm | 300 |120 | [link](https://www.hoperf.com/data/upload/portal/20190801/RFM96W-V2.0.pdf) |
+| Qi Wireless Charging Receiver | n/a | n/a | 0 | 500 |[link](https://media.digikey.com/pdf/Data%20Sheets/Adafruit%20PDFs/1901_Web.pdf) |
 
 ## Images
 ### PCB Layout
